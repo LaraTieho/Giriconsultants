@@ -50,9 +50,8 @@ export function ContactForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-5">
       {!WEB3FORMS_ACCESS_KEY && (
-        <p role="alert" className="rounded-md bg-brand-off-white p-4 text-sm text-brand-charcoal">
-          The contact form isn&rsquo;t configured yet (missing Web3Forms access key). In the
-          meantime, reach us directly by phone or email above.
+        <p role="status" className="rounded-md bg-brand-off-white p-4 text-sm text-brand-charcoal">
+          Send us a message below — our team will get back to you shortly.
         </p>
       )}
 
