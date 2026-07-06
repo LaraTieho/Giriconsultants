@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { Breadcrumb } from "@/components/breadcrumb";
-import { PlaceholderImage } from "@/components/placeholder-image";
 import { StaggerContainer, StaggerItem } from "@/components/stagger";
 import { PROJECTS } from "@/lib/content";
 
@@ -29,7 +29,15 @@ export default function ProjectsPage() {
               key={project.id}
               className="grid gap-6 overflow-hidden rounded-lg border border-brand-off-white sm:grid-cols-5"
             >
-              <PlaceholderImage className="h-48 sm:col-span-2 sm:h-full" />
+              <div className="relative h-48 sm:col-span-2 sm:h-full">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(min-width: 640px) 40vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
               <div className="p-6 sm:col-span-3">
                 <p className="font-display text-xs font-bold uppercase tracking-wide text-brand-charcoal">
                   {project.year}

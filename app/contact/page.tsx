@@ -11,11 +11,10 @@ export const metadata: Metadata = {
     "Get in touch with Giri Consultants: +266 5034 9190 / +266 6234 9190, girigroup@outlook.com, Thaba Bosiu, Boiketlo, Lesotho.",
 };
 
-// Approximate location only — exact coordinates for the Giri Group office
-// are not on file. Centred on Thaba Bosiu, Boiketlo, Lesotho.
-const MAP_LAT = -29.267;
-const MAP_LON = 27.533;
-const MAP_BBOX = "27.513,-29.287,27.553,-29.247";
+// Exact office coordinates: 29°20'56.71"S 27°39'15.07"E, Thaba Bosiu, Boiketlo, Lesotho.
+const MAP_LAT = -29.349086;
+const MAP_LON = 27.654186;
+const MAP_BBOX = "27.634186,-29.369086,27.674186,-29.329086";
 
 export default function ContactPage() {
   return (
@@ -72,11 +71,8 @@ export default function ContactPage() {
               </div>
 
               <div className="mt-8">
-                <p className="mb-2 text-xs text-brand-charcoal/90">
-                  Map location is approximate — exact office coordinates are not on file.
-                </p>
                 <iframe
-                  title="Approximate location — Thaba Bosiu, Boiketlo, Lesotho"
+                  title="Giri Group office — Thaba Bosiu, Boiketlo, Lesotho"
                   src={`https://www.openstreetmap.org/export/embed.html?bbox=${MAP_BBOX}&layer=mapnik&marker=${MAP_LAT},${MAP_LON}`}
                   className="h-64 w-full rounded-lg border border-brand-off-white"
                   loading="lazy"

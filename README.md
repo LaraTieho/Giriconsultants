@@ -49,8 +49,6 @@ Set the environment variables above in the Vercel project before the first produ
 
 ## What's still open
 
-- No project photography, staff headshots, or long-form service descriptions have been supplied
-  yet — these are intentionally shown as labelled placeholders, not stock imagery or invented
-  copy (see `/docs/site-content.md`, "Content gaps to flag to the client").
-- The contact map pin (Thaba Bosiu, Boiketlo) is approximate — exact office coordinates aren't
-  on file.
+- Project case-study photos are in; staff headshots and long-form service descriptions still
+  haven't been supplied — these remain labelled placeholders, not stock imagery or invented copy
+  (see `/docs/site-content.md`, "Content gaps to flag to the client").

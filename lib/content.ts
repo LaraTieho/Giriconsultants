@@ -84,6 +84,7 @@ export type Project = {
   year: string;
   principal: string;
   description: string;
+  image: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -93,6 +94,7 @@ export const PROJECTS: Project[] = [
     client: "GDI Advisors / Ministry of Health, Lesotho",
     year: "2023–2025",
     principal: "Tieho Lara (Director)",
+    image: "/projects/catchment-mapping-ministry-of-health.jpeg",
     description:
       "Led national GIS pre-analysis and health catchment delineation using HMIS village lists and Master Facility List (MFL) datasets. Designed catchment area modelling workflows, produced Catchment Area Maps (CAMs), RED-aligned Digital Microplans, and developed WebGIS platforms for the Ministry of Health.",
   },
@@ -102,6 +104,7 @@ export const PROJECTS: Project[] = [
     client: "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
     year: "Feb–Mar 2026",
     principal: "Tieho Lara (Director)",
+    image: "/projects/geospatial-standards-nsdi-giz.jpeg",
     description:
       "Supported national geospatial assignment to strengthen Lesotho's NSDI foundations covering data standards, UAV governance, and coordinate reference systems. Produced technical recommendations aligned to ISO, OGC, ICAO, and AFREF; developed implementation roadmaps and governance models for government and development partners.",
   },
@@ -111,6 +114,7 @@ export const PROJECTS: Project[] = [
     client: "Subcontracted via T-Square Designs (on behalf of SUN-JV & LHDA)",
     year: "July 2023",
     principal: "Delivered by Giri Consultants",
+    image: "/projects/environmental-sensitivity-polihali-dam.jpeg",
     description:
       "Produced Method Statements, Identification & Verification Reports, and an Environmental Sensitivity Map for the Polihali Dam project under the Lesotho Highlands Development Authority. Work was executed as subcontractor to T-Square Designs, appointed by the SUN-JV main contractor.",
   },
@@ -120,6 +124,7 @@ export const PROJECTS: Project[] = [
     client: "Subcontracted via Land Surveying & Engineering Co. (on behalf of LTDC)",
     year: "June 2025",
     principal: "Delivered by Giri Consultants",
+    image: "/projects/topographic-survey.jpeg",
     description:
       "Topographic survey for a proposed five-star hotel development at Thaba-Chitja. Deliverables included a Topographic Map and CAD files required for architectural and development design, supporting the Lesotho Tourism Development Corporation (LTDC).",
   },
@@ -129,6 +134,7 @@ export const PROJECTS: Project[] = [
     client: "Dr. Thabane",
     year: "July 2024",
     principal: "Delivered by Giri Consultants",
+    image: "/projects/topographic-survey.jpeg",
     description:
       "Topographic survey for a proposed filling station. Deliverables included a Topographic Map and CAD files for architectural design.",
   },
@@ -138,6 +144,7 @@ export const PROJECTS: Project[] = [
     client: "Mr. Makoti",
     year: "June 2024",
     principal: "Delivered by Giri Consultants",
+    image: "/projects/feasibility-study-flood-modelling.jpeg",
     description:
       "Flood modelling study to assess risk and inform infrastructure planning. Deliverables included a Flood Modelling Map and a Proposed Flood Distribution Plan.",
   },
@@ -147,6 +154,7 @@ export const PROJECTS: Project[] = [
     client: "T-Squared Designs",
     year: "July 2024",
     principal: "Delivered by Giri Consultants",
+    image: "/projects/environmental-sensitivity-polihali-dam.jpeg",
     description:
       "GIS mapping assignment to develop an Environmental Sensitivity Map for the Polihali Dam area. Deliverables included a Sensitivity Map and CAD files for design use.",
   },
