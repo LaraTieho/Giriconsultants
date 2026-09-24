@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Giri Group website
 
-## Getting Started
+Marketing site for Giri Group (Pty) Ltd, trading as Giri Consultants — a Basotho surveying and
+GIS consultancy in Lesotho. Next.js 16 (App Router), TypeScript, Tailwind CSS v4, Motion.
 
-First, run the development server:
+Company copy and brand rules live in [`/docs`](./docs) (`site-content.md`, `brand-guide.md`) —
+treat them as the source of truth; do not add facts, statistics, or colours beyond what's there.
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). `npm run build && npm run start` runs a
+production build locally if you want to check real (non-dev-mode) performance.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Copy `.env.local.example` to `.env.local` and fill in the values you have:
 
-## Learn More
+| Variable | Required for | Notes |
+|---|---|---|
+| `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` | The `/contact` page form to actually submit | Get a free key at [web3forms.com](https://web3forms.com). Without it, the form shows a "not configured yet" notice and falls back to the phone/email already on the page — the site still builds and deploys fine either way. |
+| `SITE_URL` | Correct Open Graph/canonical URLs and `sitemap.xml`/`robots.txt` | Set to the production domain once one exists (e.g. `https://girigroup.co.ls`). Falls back to `http://localhost:3000` if unset. |
 
-To learn more about Next.js, take a look at the following resources:
+`.env.local` is gitignored — never commit it. In Vercel, set both variables under
+**Project Settings → Environment Variables** for the Production (and Preview, if desired)
+environment.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploying to Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+No `vercel.json` is needed — this is a stock Next.js App Router project and Vercel detects it
+automatically.
 
-## Deploy on Vercel
+**Option A — connect the repo (recommended):** push this project to GitHub/GitLab/Bitbucket,
+then import it at [vercel.com/new](https://vercel.com/new). Every push to the default branch
+redeploys automatically.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Option B — CLI:**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npx vercel        # first run: links the project, deploys a preview
+npx vercel --prod # promotes to production
+```
+
+Set the environment variables above in the Vercel project before the first production deploy.
+
+## What's still open
+
+- Project case-study photos are in; staff headshots and long-form service descriptions still
+  haven't been supplied — these remain labelled placeholders, not stock imagery or invented copy
+  (see `/docs/site-content.md`, "Content gaps to flag to the client").
